@@ -1,0 +1,25 @@
+<app-add-todo></app-add-todo>
+
+<div class="filter-buttons">
+    <button
+    [class.active] = "(currentFilter$ | async) === 'all'"
+    (click)="setFilter('all')">Bütün Görevler</button>
+    
+    <button
+     [class.active] = "(currentFilter$ | async) === 'active'"
+     (click)="setFilter('active')">Aktif Görevler</button>
+
+    <button
+    [class.active] = "(currentFilter$ | async) === 'completed'"
+    (click)="setFilter('completed')">Tamamlanan Görevler</button>
+</div>
+
+<ul>
+    <li *ngFor="let todo of todos$ | async">
+        <app-todo-item 
+        [todo]="todo" 
+        (delete)="deleteTodo($event)" 
+        (toggleCompleted)="toggleCompleted(todo)">   
+        </app-todo-item>
+    </li>
+</ul>

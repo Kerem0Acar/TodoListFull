@@ -1,0 +1,35 @@
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+input[type="text"]{
+    flex: 0.5;
+    padding: 5px 12px;
+    border: 2px solid thistle;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.9s;
+}
+
+input[type="text"]:focus{
+    border: tomato;
+}
+
+button{
+    margin-left: 10px;
+    padding: 5px 25px;
+    background-color: azure;
+    color:black;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+button:hover {
+    background-color: rgb(214, 164, 103);
+}

@@ -1,0 +1,27 @@
+div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 5px;
+}
+
+button{
+    margin-left: 100px;
+    padding: 5px 12px;
+    background-color: white;
+    border-radius: 8px;
+    font-size: 13px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+
+button:hover{
+    background-color: chartreuse;
+}
+
+.completed{
+    text-decoration: line-through;
+    color: #888;
+}
+

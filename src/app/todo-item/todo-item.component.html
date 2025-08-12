@@ -1,0 +1,6 @@
+<div [class.completed]="todo.completed">
+
+    <input type="checkbox" [checked]="todo.completed" (change)="onToggle()">
+    <span>{{todo.text}}</span>
+    <button (click)="onDelete()">Sil</button>
+</div>

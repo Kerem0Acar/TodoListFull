@@ -1,0 +1,54 @@
+ul{
+    list-style: none;
+    padding: 0;
+    
+}
+
+div {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+    
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10px;
+    margin-bottom: 5px;
+    background-color: bisque;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0,0,1);
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+    opacity: 0.6;
+}
+
+input[type="checkbox"] {
+    margin-right: 15px;    
+}
+
+.filter-buttons button {
+    background-color: azure;
+    font-size: 20px ;
+    padding: 10px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5s;
+}
+
+.filter-buttons button:hover{
+    background-color: burlywood;
+}
+
+.filter-buttons button.active {
+  background-color: burlywood;
+  color: black;
+  border-color: black;
+}
+
